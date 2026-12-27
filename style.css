@@ -47,6 +47,13 @@ main { max-width: 1120px; margin: 0 auto; padding: 32px max(28px, env(safe-area-
 .portee small { color: var(--doux); font-size: 14px; }
 .legende { margin-top: 28px; color: var(--doux); font-size: 15px; }
 
+/* Décor (facultatif : seulement les étapes listées dans decor.js) */
+.suite { overflow: hidden; }
+.vignette { display: block; width: calc(100% + 48px); aspect-ratio: 3.5; object-fit: cover; margin: -22px -24px 18px; }
+.bandeau { display: block; width: 100%; aspect-ratio: 3.5; object-fit: cover; border-radius: 14px; margin: 4px 0 22px; }
+.decor { display: block; width: 100%; aspect-ratio: 3.5; object-fit: cover; border-radius: 14px; margin-top: 20px; }
+@media (prefers-color-scheme: dark) { .vignette, .bandeau, .decor { filter: brightness(.86); } }
+
 /* Étape */
 .retour { display: inline-block; padding: 8px 0; color: var(--doux); text-decoration: none; }
 .entete { border-bottom: 3px solid var(--c); padding-bottom: 20px; }
@@ -119,6 +126,7 @@ main { max-width: 1120px; margin: 0 auto; padding: 32px max(28px, env(safe-area-
   #barre, main { padding-left: 18px; padding-right: 18px; }
   nav { margin: 0 -10px; } nav a { padding: 9px 10px; }
   .portee { grid-template-columns: repeat(3, 1fr); }
+  .oeuvre .decor { display: none; }
   .portee b { font-size: 17px; }
   .choix.long { grid-template-columns: 1fr; }
 }

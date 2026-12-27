@@ -16,6 +16,7 @@ const cherche = q => `https://open.spotify.com/search/${encodeURIComponent(q)}`;
 const lien = o => `#/etape/${o.n + 1}/${o.m + 1}`;
 const faites = n => ETAPES[n].ecoutes.filter(o => etat.v[o.id]).length;
 const suivante = () => TOUT.find(o => !etat.v[o.id]);
+const image = (n, cl) => DECOR.includes(n + 1) ? `<img class="${cl}" src="img/etape-${String(n + 1).padStart(2, "0")}.jpg" alt="">` : "";
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
 
 // Une vraie écriture de rythme : ronde = pas commencé, blanche = en cours, noire = terminé
@@ -30,10 +31,10 @@ function note(e, n) {
 
 function accueil() {
   const s = suivante(), nb = TOUT.filter(o => etat.v[o.id]).length;
-  const carte = s ? `<a class="suite ${s.coul}" href="${lien(s)}">
+  const carte = s ? `<a class="suite ${s.coul}" href="${lien(s)}">${image(s.n, "vignette")}
       <span>${nb ? "Votre prochaine écoute" : "Pour commencer"}</span><h2>${ech(s.t)}</h2>
       <div>${ech(s.c)}, ${duree(s.id)}</div><span class="aller">Écouter</span></a>`
-    : `<a class="suite prune" href="#/carnet"><span>60 écoutes sur 60</span><h2>Bravo, le parcours est terminé</h2><div>Vos coups de cœur vous attendent.</div><span class="aller">Ouvrir le carnet</span></a>`;
+    : `<a class="suite prune" href="#/carnet">${image(11, "vignette")}<span>60 écoutes sur 60</span><h2>Bravo, le parcours est terminé</h2><div>Vos coups de cœur vous attendent.</div><span class="aller">Ouvrir le carnet</span></a>`;
   page.innerHTML = `<section class="accueil"><div><h1>La musique classique, une écoute à la fois</h1>
       <p class="chapo">Douze étapes, soixante écoutes. Pour chacune, une histoire et trois choses à entendre. À votre rythme : une étape par semaine, c’est un trimestre.</p></div>${carte}</section>
     <ol class="portee">${ETAPES.map((e, n) => `<li class="${ACTES[e.acte].coul}"><a href="#/etape/${n + 1}">${note(e, n)}
@@ -44,7 +45,7 @@ function accueil() {
 function etape(n) {
   const e = ETAPES[n];
   page.innerHTML = `<div class="${ACTES[e.acte].coul}"><a class="retour" href="#/">‹ Parcours</a>
-    <div class="entete"><h1>${n + 1}. ${ech(e.titre)}</h1><p>${ech(e.sous)}</p></div>
+    ${image(n, "bandeau")}<div class="entete"><h1>${n + 1}. ${ech(e.titre)}</h1><p>${ech(e.sous)}</p></div>
     <div class="deux"><section class="notion"><p class="histoire">${ech(e.intro)}</p>
       <h2>${ech(e.notion[0])}</h2><p>${ech(e.notion[1])}</p>
       <p class="geste"><b>À essayer.</b> ${ech(e.geste)}</p></section>
@@ -73,11 +74,11 @@ function ecoute(n, m) {
   const vus = new Set(etat.r[o.id] || []);
   page.innerHTML = `<div class="oeuvre ${ACTES[e.acte].coul}"><a class="retour" href="#/etape/${n + 1}">‹ ${n + 1}. ${ech(e.titre)}</a>
     <div class="entete"><h1>${ech(o.t)}</h1><p class="qui">${ech(o.c)}, ${ech(o.a)}</p></div>
-    <div class="deux"><section class="lecteur">
+    <div class="deux"><div><section class="lecteur">
         <a class="bouton" href="${spotify(o)}" target="_blank" rel="noopener">Écouter dans Spotify (${duree(o.id)})</a>
         ${navigator.onLine === false ? "" : `<iframe title="Lecteur Spotify : ${ech(o.t)}" height="${o.k === "album" ? 352 : 152}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/${o.k}/${o.id}"></iframe>`}
         <p>${ech(o.i)}</p>
-        <p>Si le lecteur ci-dessus s’arrête après 30 secondes, passez par le bouton : l’app Spotify joue l’œuvre entière.</p></section>
+        <p>Si le lecteur ci-dessus s’arrête après 30 secondes, passez par le bouton : l’app Spotify joue l’œuvre entière.</p></section>${image(n, "decor")}</div>
       <div><p class="histoire">${ech(o.h)}</p>
         <section class="reperes"><h2>À entendre, dans l’ordre</h2>${o.r.map((t, k) => `<button aria-pressed="${vus.has(k)}" class="${vus.has(k) ? "fait" : ""}"><span class="rond">${vus.has(k) ? "✓" : k + 1}</span><span>${ech(t)}</span></button>`).join("")}</section>
         <section class="avis"><h2>Alors ?</h2><div class="choix">${AVIS.map(([v, t]) => `<button data-v="${v}" aria-pressed="${etat.v[o.id] === v}">${t}</button>`).join("")}</div>

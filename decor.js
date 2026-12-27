@@ -1,0 +1,2 @@
+// Généré par outils/preparer_decor.py : étapes qui ont une image
+var DECOR = [1, 2, 3, 4, 5, 6, 7, 8, 9];
