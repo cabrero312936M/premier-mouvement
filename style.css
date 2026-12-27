@@ -1,0 +1,125 @@
+:root {
+  color-scheme: light dark;
+  --fond: #eceff1; --carte: #ffffff; --encre: #16233b; --doux: #55627a; --trait: #c6ced8; --portee: #8b97a9;
+  --vermillon: #c23a22; --ocre: #94640a; --bleu: #2359a8; --vert: #1f7257; --prune: #7b3573; --sur-coul: #ffffff;
+  --titre: Didot, "Bodoni 72", "Bodoni MT", "Playfair Display", Georgia, serif;
+  --texte: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fond: #121a29; --carte: #1c273a; --encre: #eaeef5; --doux: #a7b3c6; --trait: #34425a; --portee: #5d6c86;
+    --vermillon: #f2836c; --ocre: #e2b04e; --bleu: #8db6f2; --vert: #74cbab; --prune: #d99ad0; --sur-coul: #121a29; }
+}
+.vermillon { --c: var(--vermillon); } .ocre { --c: var(--ocre); } .bleu { --c: var(--bleu); } .vert { --c: var(--vert); } .prune { --c: var(--prune); }
+
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--fond); -webkit-text-size-adjust: 100%; }
+body { font: 17px/1.5 var(--texte); color: var(--encre); background: var(--fond); min-height: 100dvh; -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; touch-action: manipulation; }
+h1, h2, h3 { font-family: var(--titre); font-weight: 700; line-height: 1.12; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--c, var(--bleu)); outline-offset: 3px; border-radius: 6px; }
+main:focus { outline: none; }
+
+#barre { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px;
+  padding: max(8px, env(safe-area-inset-top)) max(28px, env(safe-area-inset-right)) 0 max(28px, env(safe-area-inset-left)); background: var(--fond); border-bottom: 1px solid var(--trait); }
+.marque { font: 700 22px var(--titre); text-decoration: none; padding: 10px 0; }
+nav { display: flex; gap: 4px; margin-right: -12px; }
+nav a { text-decoration: none; padding: 11px 12px; color: var(--doux); border-bottom: 3px solid transparent; }
+nav a[aria-current] { color: var(--encre); border-color: var(--encre); font-weight: 600; }
+main { max-width: 1120px; margin: 0 auto; padding: 32px max(28px, env(safe-area-inset-right)) calc(56px + env(safe-area-inset-bottom)) max(28px, env(safe-area-inset-left)); }
+
+/* Accueil : prochaine écoute + portée */
+.accueil { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 48px; align-items: center; }
+.accueil h1 { font-size: clamp(38px, 5.2vw, 58px); }
+.accueil .chapo { margin-top: 14px; color: var(--doux); max-width: 34em; }
+.suite { display: block; text-decoration: none; background: var(--c); color: var(--sur-coul); border-radius: 14px; padding: 22px 24px; }
+.suite h2 { font-size: 27px; margin: 4px 0 2px; }
+.suite .aller { display: inline-block; margin-top: 16px; padding: 10px 18px; border: 2px solid currentColor; border-radius: 99px; font-weight: 600; }
+.portee { display: grid; grid-template-columns: repeat(6, 1fr); row-gap: 26px; margin-top: 40px; padding: 0; list-style: none; }
+.portee a { display: block; text-decoration: none; height: 100%; }
+.portee svg { display: block; width: 100%; height: 132px; overflow: visible; }
+.lignes { stroke: var(--portee); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.tete { fill: var(--fond); stroke: var(--c); stroke-width: 4; }
+.pleine .tete { fill: var(--c); }
+.hampe { stroke: var(--c); stroke-width: 3; }
+.portee .nom { padding: 6px 12px 0 0; line-height: 1.25; }
+.portee b { display: block; font: 700 19px/1.15 var(--titre); }
+.portee small { color: var(--doux); font-size: 14px; }
+.legende { margin-top: 28px; color: var(--doux); font-size: 15px; }
+
+/* Étape */
+.retour { display: inline-block; padding: 8px 0; color: var(--doux); text-decoration: none; }
+.entete { border-bottom: 3px solid var(--c); padding-bottom: 20px; }
+.entete h1 { font-size: clamp(36px, 5vw, 54px); }
+.entete p { color: var(--doux); font-size: 19px; margin-top: 6px; }
+.deux { display: grid; grid-template-columns: 5fr 7fr; gap: 40px; margin-top: 28px; align-items: start; }
+.notion h2 { font-size: 26px; margin: 26px 0 8px; }
+.geste { margin-top: 18px; padding: 14px 18px; background: var(--carte); border-radius: 10px; }
+.geste b { color: var(--c); }
+.pistes { list-style: none; padding: 0; }
+.pistes a { display: grid; grid-template-columns: 34px 1fr auto; gap: 14px; align-items: center; padding: 15px 0; text-decoration: none; border-bottom: 1px solid var(--trait); }
+.pistes b { display: block; font: 700 21px/1.2 var(--titre); }
+.pistes small { color: var(--doux); font-size: 15px; }
+.pistes .duree { color: var(--doux); font-variant-numeric: tabular-nums; }
+.rond { width: 30px; height: 30px; border-radius: 50%; border: 2.5px solid var(--c); display: grid; place-items: center; color: var(--c); font-size: 15px; font-weight: 700; }
+.fait .rond { background: var(--c); color: var(--sur-coul); }
+
+/* Écoute */
+.oeuvre h1 { font-size: clamp(32px, 4.4vw, 48px); }
+.oeuvre .qui { font-size: 20px; margin-top: 8px; }
+.oeuvre .par { color: var(--doux); }
+.lecteur { background: var(--carte); border-radius: 14px; padding: 16px; }
+.lecteur iframe { display: block; width: 100%; border: 0; border-radius: 12px; background: var(--fond); }
+.bouton { display: block; width: 100%; text-align: center; text-decoration: none; font-weight: 600; padding: 14px 18px; border-radius: 99px; background: var(--c); color: var(--sur-coul); }
+.lecteur .bouton { margin-bottom: 14px; }
+.lecteur p { margin-top: 10px; font-size: 14.5px; color: var(--doux); }
+.histoire { font-size: 19px; }
+.reperes h2, .avis h2, .quiz h2 { font-size: 26px; margin: 28px 0 6px; }
+.reperes button { display: grid; grid-template-columns: 34px 1fr; gap: 14px; width: 100%; text-align: left; padding: 13px 0; border-bottom: 1px solid var(--trait); }
+.choix { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+.choix button { min-height: 52px; padding: 8px; border: 2px solid var(--trait); border-radius: 12px; background: var(--carte); line-height: 1.2; }
+.choix button[aria-pressed=true] { border-color: var(--c); background: var(--c); color: var(--sur-coul); font-weight: 600; }
+.apres { margin-top: 20px; display: grid; gap: 16px; }
+.apres a:not(.bouton) { color: var(--c); font-weight: 600; }
+
+/* Quiz */
+.quiz { margin-top: 44px; padding-top: 4px; border-top: 1px solid var(--trait); }
+.question { padding: 14px 0; }
+.question p { font-weight: 600; }
+.question .explication { font-weight: 400; color: var(--doux); margin-top: 10px; }
+.choix button.bon { border-color: var(--vert); background: var(--vert); color: var(--sur-coul); }
+.choix button.faux { border-color: var(--trait); text-decoration: line-through; color: var(--doux); }
+.choix button:disabled { cursor: default; opacity: 1; }
+
+/* Frise */
+.titre-page { font-size: clamp(36px, 5vw, 50px); }
+.sous-page { color: var(--doux); margin: 8px 0 24px; max-width: 40em; }
+.defile { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.frise { position: relative; min-width: 860px; padding: 44px 0 8px; }
+.periode { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--trait); padding-left: 8px; font-size: 14px; color: var(--doux); line-height: 1.2; }
+.vie { position: relative; height: 30px; }
+.vie a { position: absolute; top: 2px; height: 26px; border-radius: 5px; background: var(--c); color: var(--sur-coul); text-decoration: none; font-size: 14px; font-weight: 600; line-height: 26px; padding: 0 8px; white-space: nowrap; }
+.vie a.court { color: transparent; }
+.vie span { position: absolute; top: 2px; line-height: 26px; font-size: 14px; font-weight: 600; pointer-events: none; }
+
+.mots { columns: 2; column-gap: 48px; }
+.mots div { break-inside: avoid; padding: 12px 0; border-bottom: 1px solid var(--trait); }
+.mots dt { font: 700 20px/1.2 var(--titre); }
+.mots dd { margin: 4px 0 0; color: var(--doux); }
+
+.carnet h2 { font-size: 27px; margin: 30px 0 4px; }
+.carnet .pistes a { grid-template-columns: 1fr auto; }
+.discret { margin-top: 44px; color: var(--doux); text-decoration: underline; padding: 12px 0; }
+
+@media (max-width: 760px) {
+  .accueil, .deux { grid-template-columns: 1fr; gap: 24px; }
+  .mots { columns: 1; }
+}
+@media (max-width: 600px) {
+  #barre, main { padding-left: 18px; padding-right: 18px; }
+  nav { margin: 0 -10px; } nav a { padding: 9px 10px; }
+  .portee { grid-template-columns: repeat(3, 1fr); }
+  .portee b { font-size: 17px; }
+  .choix.long { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: no-preference) { .rond, .choix button { transition: background .2s, border-color .2s; } }
