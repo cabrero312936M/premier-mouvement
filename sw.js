@@ -1,5 +1,5 @@
 // Hors ligne (HTTPS ou localhost) : réseau d'abord, cache en secours. La musique, elle, vient toujours de Spotify.
-const VERSION = "premier-mouvement-v2";
+const VERSION = "premier-mouvement-v3";
 importScripts("decor.js");
 const CORE = [...DECOR.map(n => `img/etape-${String(n).padStart(2, "0")}.jpg`), "decor.js", "./", "index.html", "style.css", "app.js", "donnees.js", "durees.js", "manifest.webmanifest", "icones/icone-180.png", "icones/icone-192.png", "icones/icone-512.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting())));

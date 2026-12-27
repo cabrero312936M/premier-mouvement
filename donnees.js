@@ -18,7 +18,7 @@ const ETAPES = [
   ecoutes: [
   { id: "6cUCckpdlqHJ5Ascf2uH2A", k: "track", t: "Symphonie n° 5, 1er mouvement", c: "Beethoven", a: "1808", i: "Carlos Kleiber, Philharmonique de Vienne",
     h: "Trois notes brèves, une longue. Beethoven bâtit plus de sept minutes de musique sur ce minuscule motif.",
-    r: ["Le motif « pom-pom-pom-pooom », lancé deux fois, puis repris de pupitre en pupitre.", "Un appel de cor, puis une mélodie douce aux violons : le motif gronde encore dessous, dans les basses.", "Au milieu de la tempête, tout s’arrête : un hautbois chante seul quelques secondes."],
+    r: ["Le motif « pom-pom-pom-pooom », lancé deux fois, puis repris de pupitre en pupitre.", "Un appel de cor, puis une mélodie douce aux violons : le motif gronde encore dessous, dans les basses.", "Au milieu de la tempête, tout s’arrête : un hautbois chante seul quelques secondes."],
     p: ["Le 4e mouvement, qui passe de l’ombre à la lumière", "Beethoven Symphony 5 Kleiber Allegro"] },
   { id: "5XG44N2hyQns8V7XZHL9Ym", k: "track", t: "Le Printemps, 1er mouvement", c: "Vivaldi", a: "1725", i: "Janine Jansen, violon",
     h: "Chaque concerto des Quatre Saisons est publié avec un sonnet : la musique raconte précisément ce que dit le poème.",
@@ -39,12 +39,12 @@ const ETAPES = [
   ],
   quiz: [
     ["Combien de notes compte le célèbre motif de la 5e symphonie ?", "Quatre", "Huit", "Douze", "Trois brèves et une longue. Tout le mouvement en découle."],
-    ["Où se passe « Au matin » dans la pièce d’Ibsen ?", "Au Maroc", "En Norvège", "En Suisse", "Peer Gynt voyage : le fjord n’existe que dans notre imagination."],
+    ["Où se passe « Au matin » dans la pièce d’Ibsen ?", "Au Maroc", "En Norvège", "En Suisse", "Peer Gynt voyage : le fjord n’existe que dans notre imagination."],
     ["Qu’est-ce qu’un thème ?", "Une idée musicale qui revient", "Le titre du morceau", "La partie la plus forte", "Repérer ses retours est la meilleure façon de ne pas se perdre."]
   ] },
 
 { acte: 0, note: 3, titre: "Qui joue quoi ?", sous: "Mettre un visage sur chaque son",
-  intro: "L’orchestre est une société avec ses familles et ses caractères. Après cette étape, vous saurez dire « tiens, un basson ».",
+  intro: "L’orchestre est une société avec ses familles et ses caractères. Après cette étape, vous saurez dire « tiens, un basson ».",
   notion: ["Le timbre", "Le timbre, c’est la couleur d’un son : la même note ne sonne pas pareil à la flûte ou au violoncelle. Quatre familles composent l’orchestre : les cordes, les bois, les cuivres et les percussions."],
   geste: "Choisissez un seul instrument et ne suivez que lui pendant une minute.",
   ecoutes: [
@@ -61,7 +61,7 @@ const ETAPES = [
     r: ["Le violoncelle est le cygne : une ligne très longue, presque sans respiration.", "Le piano est l’eau : de petites vagues régulières sous la mélodie.", "La dernière montée vers l’aigu, puis le son qui s’éteint."],
     p: ["Après un rêve de Fauré, au violoncelle", "Fauré Après un rêve cello"] },
   { id: "6BKcbGaoqA8BeaJX0F2hbz", k: "track", t: "Variations et fugue sur un thème de Purcell", c: "Britten", a: "1946", i: "Orchestre symphonique de Londres",
-    h: "Son autre titre dit tout : « Guide de l’orchestre pour une jeune personne ». L’orchestre se démonte, puis se remonte sous vos yeux.",
+    h: "Son autre titre dit tout : « Guide de l’orchestre pour une jeune personne ». L’orchestre se démonte, puis se remonte sous vos yeux.",
     r: ["Le thème passe à tout l’orchestre, puis aux bois, aux cuivres, aux cordes et aux percussions.", "Chaque instrument a sa variation, de la flûte aux percussions.", "La fugue finale : tous rentrent un par un, puis les cuivres ramènent le thème par-dessus."],
     p: ["Les Interludes marins de Britten", "Britten Four Sea Interludes"] },
   { id: "418dTwOTWCJ8M113A6O6sP", k: "track", t: "Boléro", c: "Ravel", a: "1928", i: "Charles Dutoit, Orchestre symphonique de Montréal",
@@ -89,8 +89,8 @@ const ETAPES = [
     r: ["La toccata : des éclairs, des silences, des accords qui s’empilent.", "La fugue commence : une voix seule court, puis une deuxième reprend le même air.", "À la fin, retour au théâtre du début, en plus massif."],
     p: ["La Passacaille en ut mineur, sommet de l’orgue", "Bach Passacaglia C minor organ"] },
   { id: "7CVa2Xel10KaShJu122dkv", k: "track", t: "La mort de Didon", c: "Purcell", a: "vers 1689", i: "Janet Baker, mezzo-soprano",
-    h: "Abandonnée par Énée, la reine de Carthage fait ses adieux : « Remember me ».",
-    r: ["La basse descend, pas à pas, puis recommence. Le même motif tourne pendant tout l’air.", "La voix déborde de ce cadre : elle ne s’arrête jamais là où on l’attend.", "« Remember me » : la même note répétée, puis le grand saut vers l’aigu."],
+    h: "Abandonnée par Énée, la reine de Carthage fait ses adieux : « Remember me ».",
+    r: ["La basse descend, pas à pas, puis recommence. Le même motif tourne pendant tout l’air.", "La voix déborde de ce cadre : elle ne s’arrête jamais là où on l’attend.", "« Remember me » : la même note répétée, puis le grand saut vers l’aigu."],
     p: ["Le chœur final qui suit cet air", "Purcell Dido With drooping wings"] },
   { id: "4BUCWKW7KN7F9Dhn65hock", k: "track", t: "Les Sauvages (Les Indes galantes)", c: "Rameau", a: "1736", i: "Sabine Devieilhe, Les Ambassadeurs",
     h: "En 1725, Rameau voit danser à Paris des Amérindiens de Louisiane. Il en tire une pièce de clavecin, puis cette scène d’opéra.",
@@ -112,14 +112,14 @@ const ETAPES = [
   notion: ["Question et réponse", "Une phrase classique va souvent par deux : la première reste en suspens, la seconde conclut. L’oreille le sent sans connaître une note. Les compositeurs jouent de cette attente, pour la combler ou pour la tromper."],
   geste: "À chaque phrase, demandez-vous : est-ce une question ou une réponse ?",
   ecoutes: [
-  { id: "6zV95oODo3qFqMueh0GUQI", k: "track", t: "Symphonie n° 94 « La Surprise », Andante", c: "Haydn", a: "1791", i: "Christopher Hogwood, Academy of Ancient Music",
+  { id: "6zV95oODo3qFqMueh0GUQI", k: "track", t: "Symphonie n° 94 « La Surprise », Andante", c: "Haydn", a: "1791", i: "Christopher Hogwood, Academy of Ancient Music",
     h: "Haydn, farceur, glisse une détonation dans le mouvement le plus sage. Ne montez pas trop le volume.",
     r: ["Un petit air de comptine, joué doucement, puis encore plus doucement… et boum.", "L’air se déguise : ce sont des variations.", "Une variation passe en mineur, sombre et martiale. Le même air, méconnaissable."],
-    p: ["Le finale de la symphonie « Les Adieux », où l’orchestre s’en va", "Haydn Symphony 45 Farewell finale"] },
+    p: ["Le finale de la symphonie « Les Adieux », où l’orchestre s’en va", "Haydn Symphony 45 Farewell finale"] },
   { id: "2fC30Rt5tFa6FA2jNb4fiz", k: "track", t: "Symphonie n° 40, 1er mouvement", c: "Mozart", a: "1788", i: "Riccardo Minasi, Ensemble Resonanz",
     h: "Une des trois dernières symphonies de Mozart, écrites en un seul été. Celle-ci ne tient pas en place.",
     r: ["L’accompagnement commence avant la mélodie : on prend le train en marche.", "Le second thème, plus calme, partagé entre cordes et bois.", "Au centre, l’air du début est découpé et passe par des régions très agitées."],
-    p: ["Le finale de la symphonie n° 41 « Jupiter »", "Mozart Symphony 41 Jupiter Molto allegro"] },
+    p: ["Le finale de la symphonie n° 41 « Jupiter »", "Mozart Symphony 41 Jupiter Molto allegro"] },
   { id: "0caVLlW0FBf1f6rGhYPgfj", k: "track", t: "Concerto pour piano n° 21, Andante", c: "Mozart", a: "1785", i: "Maria João Pires, piano",
     h: "Un des mouvements lents les plus aimés de Mozart, popularisé par le film suédois Elvira Madigan.",
     r: ["Les violons jouent avec sourdine, sur un battement doux et régulier.", "Le piano entre et chante le même air, seul au-dessus.", "Des ombres passent : quelques accords grincent un instant, puis se résolvent."],
@@ -144,11 +144,11 @@ const ETAPES = [
   notion: ["La nuance", "Du presque rien (pianissimo) au très fort (fortissimo) : ce sont les nuances. Beethoven en fait un moteur dramatique. La montée progressive s’appelle un crescendo, la descente un decrescendo."],
   geste: "Suivez seulement le volume, comme une courbe de relief.",
   ecoutes: [
-  { id: "3DNRdudZ2SstnDCVKFdXxG", k: "track", t: "Sonate « Clair de lune », 1er mouvement", c: "Beethoven", a: "1801", i: "Paul Lewis, piano",
+  { id: "3DNRdudZ2SstnDCVKFdXxG", k: "track", t: "Sonate « Clair de lune », 1er mouvement", c: "Beethoven", a: "1801", i: "Paul Lewis, piano",
     h: "Le surnom n’est pas de lui : un critique, Rellstab, l’inventa après sa mort.",
     r: ["Trois notes qui tournent sans fin : c’est le tapis.", "Au-dessus, une mélodie presque immobile, sur une note répétée.", "À la fin, la mélodie passe dans le grave, à la main gauche."],
     p: ["Le 3e mouvement de la même sonate : un ouragan", "Beethoven Moonlight Sonata Presto agitato"] },
-  { id: "76wXMaJVSr0nSsKsSdwAiu", k: "track", t: "Concerto « L’Empereur », Adagio", c: "Beethoven", a: "1809", i: "Jan Lisiecki, piano",
+  { id: "76wXMaJVSr0nSsKsSdwAiu", k: "track", t: "Concerto « L’Empereur », Adagio", c: "Beethoven", a: "1809", i: "Jan Lisiecki, piano",
     h: "Vienne est bombardée par les troupes de Napoléon. Beethoven écrit l’une de ses pages les plus sereines.",
     r: ["Les cordes seules, en sourdine, comme un hymne.", "Le piano entre d’en haut, en descendant doucement.", "Tout à la fin, le piano essaie tout bas un nouvel air : c’est le finale qui se prépare."],
     p: ["Le finale, qui s’enchaîne sans pause", "Beethoven Emperor Concerto Rondo Lisiecki"] },
@@ -158,22 +158,22 @@ const ETAPES = [
     p: ["Le finale de la 7e, une danse endiablée", "Beethoven Symphony 7 Allegro con brio Kleiber"] },
   { id: "2F0mD5DjrlMca5BBQbtWZ7", k: "track", t: "Quatuor n° 13, Cavatine", c: "Beethoven", a: "1826", i: "Quatuor Alban Berg",
     h: "Beethoven est sourd. Cette page a été gravée sur le disque d’or des sondes Voyager : elle voyage entre les étoiles.",
-    r: ["Quatre instruments seulement, qui chantent comme un petit chœur.", "Le deuxième violon parle souvent juste avant le premier, comme un ami.", "Vers les deux tiers, le premier violon se brise, haletant. Beethoven a noté « oppressé »."],
+    r: ["Quatre instruments seulement, qui chantent comme un petit chœur.", "Le deuxième violon parle souvent juste avant le premier, comme un ami.", "Vers les deux tiers, le premier violon se brise, haletant. Beethoven a noté « oppressé »."],
     p: ["Le Chant de reconnaissance du quatuor n° 15", "Beethoven Heiliger Dankgesang Quartet 15"] },
   { id: "6tafBGmYbMXZUDrBSCTzXy", k: "track", t: "Symphonie n° 9, finale avec chœur", c: "Beethoven", a: "1824", i: "Herbert von Karajan, Philharmonique de Berlin",
     h: "Faire chanter un chœur dans une symphonie : l’idée fait scandale autant qu’elle émerveille. L’Ode à la joie est devenue l’hymne européen.",
-    r: ["Un baryton seul interrompt l’orchestre : « Ô amis, pas ces sons-là ! »", "Au milieu, une petite marche avec triangle et cymbales, puis un ténor.", "Un passage lent et solennel, puis une accélération générale jusqu’à la fin."],
+    r: ["Un baryton seul interrompt l’orchestre : « Ô amis, pas ces sons-là ! »", "Au milieu, une petite marche avec triangle et cymbales, puis un ténor.", "Un passage lent et solennel, puis une accélération générale jusqu’à la fin."],
     p: ["La symphonie entière vous attend à l’étape 12", "Beethoven Symphony 9 Karajan"] }
   ],
   quiz: [
-    ["Qui a baptisé la sonate « Clair de lune » ?", "Un critique, après la mort de Beethoven", "Beethoven", "Son éditeur, à la parution", "Beethoven l’avait sous-titrée « presque une fantaisie »."],
-    ["Qu’est-ce qu’un crescendo ?", "Une montée progressive du volume", "Une accélération", "Une note très aiguë", "Accélérer se dit « accelerando »."],
+    ["Qui a baptisé la sonate « Clair de lune » ?", "Un critique, après la mort de Beethoven", "Beethoven", "Son éditeur, à la parution", "Beethoven l’avait sous-titrée « presque une fantaisie »."],
+    ["Qu’est-ce qu’un crescendo ?", "Une montée progressive du volume", "Une accélération", "Une note très aiguë", "Accélérer se dit « accelerando »."],
     ["Quelle nouveauté apporte la 9e symphonie ?", "Des voix dans la symphonie", "Un piano soliste", "L’absence de cordes", "Quatre solistes et un chœur chantent le poème de Schiller."]
   ] },
 
 { acte: 2, note: 6, titre: "Le piano romantique", sous: "Un instrument pour tout confier",
   intro: "Le piano gagne en puissance et entre dans les salons. Il devient à la fois un journal intime et un spectacle.",
-  notion: ["Le rubato", "« Temps volé » en italien : l’interprète ralentit une note, rattrape la suivante. Le battement respire. C’est ce qui rend deux versions du même nocturne si différentes."],
+  notion: ["Le rubato", "« Temps volé » en italien : l’interprète ralentit une note, rattrape la suivante. Le battement respire. C’est ce qui rend deux versions du même nocturne si différentes."],
   geste: "Essayez de battre la mesure. Là où vous n’y arrivez plus, c’est le rubato.",
   ecoutes: [
   { id: "6tp0X9kioYeGaRYBJKpCTM", k: "track", t: "Impromptu op. 90 n° 3", c: "Schubert", a: "1827", i: "Radu Lupu, piano",
@@ -186,7 +186,7 @@ const ETAPES = [
     p: ["Le nocturne posthume en do dièse mineur", "Chopin Nocturne 20 Pires"] },
   { id: "5Ks5ENUFNQDfaqxjZnCkVJ", k: "track", t: "Ballade n° 1", c: "Chopin", a: "1835", i: "Krystian Zimerman, piano",
     h: "Un récit sans texte, de neuf minutes. C’est elle que joue le pianiste devant l’officier allemand dans Le Pianiste.",
-    r: ["Quelques notes de conteur : « Il était une fois… »", "Un second thème, tendre, revient plus tard en version triomphale.", "La coda : la dernière minute bascule dans la catastrophe."],
+    r: ["Quelques notes de conteur : « Il était une fois… »", "Un second thème, tendre, revient plus tard en version triomphale.", "La coda : la dernière minute bascule dans la catastrophe."],
     p: ["La Ballade n° 4, plus secrète", "Chopin Ballade 4 Zimerman"] },
   { id: "0DlLKzLwpcnlxVwiV6061i", k: "track", t: "Rêverie (Scènes d’enfants)", c: "Schumann", a: "1838", i: "Marc-André Hamelin, piano",
     h: "Des souvenirs d’enfance racontés par un adulte. Horowitz en avait fait son bis favori.",
@@ -198,7 +198,7 @@ const ETAPES = [
     p: ["Rêve d’amour n° 3, le Liszt poète", "Liszt Liebestraum 3"] }
   ],
   quiz: [
-    ["Que veut dire « rubato » ?", "Temps volé", "Très vite", "Avec douleur", "On prend un peu de temps ici, on le rend là."],
+    ["Que veut dire « rubato » ?", "Temps volé", "Très vite", "Avec douleur", "On prend un peu de temps ici, on le rend là."],
     ["De quel instrument Liszt transpose-t-il la virtuosité dans La Campanella ?", "Le violon", "La harpe", "L’orgue", "Le thème vient d’un concerto pour violon de Paganini."],
     ["Quel art inspire les mélodies de Chopin ?", "L’opéra italien", "La fanfare militaire", "Le chant grégorien", "D’où ces ornements, comme une chanteuse qui varie sa reprise."]
   ] },
@@ -220,14 +220,14 @@ const ETAPES = [
     h: "Gainsbourg l’a empruntée pour Baby Alone in Babylone. On l’entend aussi dans le film Aimez-vous Brahms ?",
     r: ["Le thème aux violoncelles : une valse qui n’ose pas danser.", "Un milieu plus léger, aux bois, un peu hésitant.", "Le thème revient au cor. Même air, autre solitude."],
     p: ["L’Intermezzo op. 118 n° 2, au piano", "Brahms Intermezzo op 118 no 2"] },
-  { id: "4zu8ZdJFmfzgpuVlTyNpsR", k: "track", t: "Symphonie « Du Nouveau Monde », finale", c: "Dvořák", a: "1893", i: "István Kertész, Orchestre symphonique de Londres",
+  { id: "4zu8ZdJFmfzgpuVlTyNpsR", k: "track", t: "Symphonie « Du Nouveau Monde », finale", c: "Dvořák", a: "1893", i: "István Kertész, Orchestre symphonique de Londres",
     h: "Un Tchèque à New York écrit l’Amérique avec le mal du pays. Neil Armstrong en aurait emporté un enregistrement vers la Lune.",
     r: ["Quelques secondes de menace aux cordes, puis le thème aux cuivres.", "Une clarinette rêveuse répond au milieu du tumulte.", "Les thèmes des mouvements précédents reviennent. Le dernier accord, lui, s’éteint doucement."],
     p: ["Le Largo de la même symphonie", "Dvorak New World Largo Kertesz"] },
   { id: "0cqcRqZgkNHanWQ8slYA0v", k: "track", t: "Symphonie n° 5, Adagietto", c: "Mahler", a: "1902", i: "Daniel Barenboim, Orchestre symphonique de Chicago",
     h: "Peut-être une lettre d’amour à Alma, sa future femme. Visconti en a fait la musique de Mort à Venise.",
     r: ["Uniquement des cordes et une harpe. Tout l’orchestre se tait.", "Les notes se retiennent, se retardent : la phrase refuse de se poser.", "La dernière montée, puis un accord tenu très longtemps."],
-    p: ["Le lied « Ich bin der Welt abhanden gekommen »", "Mahler Ich bin der Welt abhanden gekommen"] }
+    p: ["Le lied « Ich bin der Welt abhanden gekommen »", "Mahler Ich bin der Welt abhanden gekommen"] }
   ],
   quiz: [
     ["Que décrit La Moldau ?", "Le cours d’un fleuve", "Une bataille", "Un bal", "De la source à Prague, avec tout ce qu’on voit sur les rives."],
@@ -245,7 +245,7 @@ const ETAPES = [
     r: ["Dès le début, l’orchestre est aussi furieux qu’elle.", "Les notes piquées suraiguës : la voix devient presque une flûte.", "La fin : elle prend les dieux à témoin."],
     p: ["Le duo Papageno-Papagena, tout en drôlerie", "Mozart Papageno Papagena duet"] },
   { id: "3JJhiIu90gwfe1SXjpTNws", k: "track", t: "Habanera (Carmen)", c: "Bizet", a: "1875", i: "Maria Callas, avec Georges Prêtre",
-    h: "Carmen se présente : « L’amour est un oiseau rebelle ». Bizet reprit sans le savoir la chanson d’un contemporain, Iradier.",
+    h: "Carmen se présente : « L’amour est un oiseau rebelle ». Bizet reprit sans le savoir la chanson d’un contemporain, Iradier.",
     r: ["Le rythme de habanera au violoncelle. Il ne change jamais.", "La mélodie glisse vers le bas, par tout petits pas.", "Le chœur répète, Carmen le nargue."],
     p: ["L’air de la fleur, la réponse de Don José", "Bizet La fleur que tu m'avais jetée"] },
   { id: "1UYzQtgRWAyI18PJEFjeWO", k: "track", t: "Duo des fleurs (Lakmé)", c: "Delibes", a: "1883", i: "Nadine Sierra et Pretty Yende, sopranos",
@@ -253,17 +253,17 @@ const ETAPES = [
     r: ["Deux voix si proches qu’elles semblent n’en faire qu’une.", "Un balancement de barque.", "Au milieu, elles se répondent. Puis le premier air revient et s’éloigne."],
     p: ["L’Air des clochettes, du même opéra", "Delibes Air des clochettes Lakmé"] },
   { id: "74WjYdm3Lvbwnds4thYPUU", k: "track", t: "Nessun dorma (Turandot)", c: "Puccini", a: "1926", i: "Luciano Pavarotti, ténor",
-    h: "« Que personne ne dorme » : la princesse a jusqu’à l’aube pour découvrir son nom. Calaf est sûr de gagner.",
-    r: ["Un début retenu, presque parlé.", "Un chœur de femmes, au loin, craint la mort si l’on ne trouve pas.", "« Vincerò ! » : je vaincrai. La note que tout le monde attend."],
+    h: "« Que personne ne dorme » : la princesse a jusqu’à l’aube pour découvrir son nom. Calaf est sûr de gagner.",
+    r: ["Un début retenu, presque parlé.", "Un chœur de femmes, au loin, craint la mort si l’on ne trouve pas.", "« Vincerò ! » : je vaincrai. La note que tout le monde attend."],
     p: ["E lucevan le stelle, l’adieu de Tosca", "Puccini E lucevan le stelle Pavarotti"] },
   { id: "5j9FvY8pDRzFtXYIPYRyTG", k: "track", t: "Requiem, In paradisum", c: "Fauré", a: "1888", i: "Paavo Järvi, Orchestre et Chœur de Paris",
-    h: "Pas de terreur ici. Fauré voyait la mort comme « une délivrance heureuse ».",
+    h: "Pas de terreur ici. Fauré voyait la mort comme « une délivrance heureuse ».",
     r: ["Un dessin lumineux qui tourne sans cesse à l’accompagnement.", "Les voix de femmes seules, très haut, comme suspendues.", "Le chœur entier ne les rejoint que pour quelques mots."],
     p: ["Le Cantique de Jean Racine", "Fauré Cantique de Jean Racine"] }
   ],
   quiz: [
     ["Quelle est la voix d’homme la plus grave ?", "La basse", "Le ténor", "Le baryton", "Dans l’ordre, du plus aigu au plus grave : ténor, baryton, basse."],
-    ["Que signifie « Vincerò » ?", "Je vaincrai", "Personne ne dort", "Je t’aime", "Calaf conclut son air sur cette certitude."],
+    ["Que signifie « Vincerò » ?", "Je vaincrai", "Personne ne dort", "Je t’aime", "Calaf conclut son air sur cette certitude."],
     ["Qu’est-ce qui ne change jamais dans la Habanera ?", "Le rythme du violoncelle", "La hauteur de la voix", "Le volume", "Un même motif du début à la fin, pendant que Carmen prend toutes les libertés."]
   ] },
 
@@ -277,7 +277,7 @@ const ETAPES = [
     r: ["Une basse, un accord. Une basse, un accord. Deux couleurs alternent.", "La mélodie arrive tard et se promène, sans se presser.", "Tout est joué deux fois. La fin de la seconde s’assombrit."],
     p: ["La Gnossienne n° 1", "Satie Gnossienne 1 Ciccolini"] },
   { id: "1cmigB9I6IRpFqjIbzvSQB", k: "track", t: "Clair de lune", c: "Debussy", a: "1905", i: "Alice Sara Ott, piano",
-    h: "Inspiré du poème de Verlaine : « Votre âme est un paysage choisi… »",
+    h: "Inspiré du poème de Verlaine : « Votre âme est un paysage choisi… »",
     r: ["Le début flotte : impossible de battre la mesure.", "Les arpèges arrivent : l’eau se met à couler sous la mélodie.", "L’air du début revient, avec l’eau encore en mouvement dessous."],
     p: ["La Cathédrale engloutie", "Debussy La cathédrale engloutie"] },
   { id: "04BATc4t0GZvQ5K4M7sd6x", k: "track", t: "Prélude à l’après-midi d’un faune", c: "Debussy", a: "1894", i: "François-Xavier Roth, Orchestre symphonique de Londres",
@@ -321,8 +321,8 @@ const ETAPES = [
     r: ["Une seule phrase, qui monte par degrés comme un escalier.", "Elle passe des violons aux altos, puis aux violoncelles.", "Le sommet, à la limite du cri. Un long silence, puis l’apaisement."],
     p: ["Le mouvement lent de son concerto pour violon", "Barber Violin Concerto Andante"] },
   { id: "69cSe85aTScwCICHKpXbjW", k: "track", t: "Valse n° 2", c: "Chostakovitch", a: "années 1950", i: "Riccardo Chailly, Concertgebouw d’Amsterdam",
-    h: "Longtemps vendue sous le nom de « Suite de jazz n° 2 », par erreur : c’est une suite pour orchestre de variétés. Kubrick l’a choisie pour Eyes Wide Shut.",
-    r: ["Le « un-deux-trois » bien appuyé, puis un saxophone.", "Les cordes reprennent l’air en grand.", "Un trombone s’en empare. Sourire ou grimace ? À vous de dire."],
+    h: "Longtemps vendue sous le nom de « Suite de jazz n° 2 », par erreur : c’est une suite pour orchestre de variétés. Kubrick l’a choisie pour Eyes Wide Shut.",
+    r: ["Le « un-deux-trois » bien appuyé, puis un saxophone.", "Les cordes reprennent l’air en grand.", "Un trombone s’en empare. Sourire ou grimace ? À vous de dire."],
     p: ["Le 2e mouvement de la symphonie n° 10, la face violente", "Shostakovich Symphony 10 Allegro"] }
   ],
   quiz: [
@@ -345,7 +345,7 @@ const ETAPES = [
     r: ["La pulsation : pianos et percussions ne s’arrêtent jamais.", "Les clarinettes et les voix enflent puis disparaissent, le temps d’une respiration.", "À chaque vague, la couleur change : c’est l’accord suivant."],
     p: ["L’œuvre complète, à écouter en marchant", "Reich Music for 18 Musicians"] },
   { id: "4wudbbceOZKjRlhTtbHvAs", k: "track", t: "Spiegel im Spiegel", c: "Pärt", a: "1978", i: "Vladimir Spivakov, violon, et Sergej Bezrodny, piano",
-    h: "« Miroir dans le miroir ». Après des années de crise, l’Estonien Arvo Pärt repart de presque rien.",
+    h: "« Miroir dans le miroir ». Après des années de crise, l’Estonien Arvo Pärt repart de presque rien.",
     r: ["Le piano : trois notes montantes, encore et encore, et parfois une cloche grave.", "Le violon joue une phrase de deux notes, puis de trois, puis de quatre…", "Chaque phrase revient toujours se poser sur la même note."],
     p: ["Cantus in Memoriam Benjamin Britten", "Pärt Cantus in Memoriam Benjamin Britten"] },
   { id: "4gdwUYVnVv8u0t6XaYob4v", k: "track", t: "Glassworks, Opening", c: "Glass", a: "1982", i: "Michael Riesman, piano, Philip Glass Ensemble",
@@ -359,7 +359,7 @@ const ETAPES = [
   ],
   quiz: [
     ["Qu’est-ce qui caractérise le minimalisme ?", "La répétition et de lents changements", "Des morceaux très courts", "L’absence de rythme", "Reich et Glass en sont les figures les plus connues."],
-    ["Combien d’accords forment le cycle de Music for 18 Musicians ?", "Onze", "Deux", "Cent", "« Pulses » les présente l’un après l’autre."],
+    ["Combien d’accords forment le cycle de Music for 18 Musicians ?", "Onze", "Deux", "Cent", "« Pulses » les présente l’un après l’autre."],
     ["Quelle œuvre Max Richter recompose-t-il ?", "Les Quatre Saisons", "Le Boléro", "Le Messie", "La boucle est bouclée avec l’étape 1."]
   ] },
 
@@ -376,7 +376,7 @@ const ETAPES = [
     h: "Après l’échec de sa première symphonie, Rachmaninov n’écrit presque plus pendant trois ans. Ce concerto, dédié au médecin qui l’a soigné, est sa renaissance.",
     r: ["Le tout début : le piano seul, des cloches de plus en plus fortes.", "2e mouvement : flûte, clarinette et piano se confient.", "3e mouvement : le grand thème lyrique, qui revient en apothéose à la fin."],
     p: ["Le concerto n° 3, plus redoutable encore", "Rachmaninov Piano Concerto 3"] },
-  { id: "34OY7jgC2TzZD1sXr9MyV5", k: "album", t: "Symphonie « Du Nouveau Monde »", c: "Dvořák", a: "1893", i: "István Kertész, Philharmonique de Vienne (plages 1 à 4)",
+  { id: "34OY7jgC2TzZD1sXr9MyV5", k: "album", t: "Symphonie « Du Nouveau Monde »", c: "Dvořák", a: "1893", i: "István Kertész, Philharmonique de Vienne (plages 1 à 4)",
     h: "Vous avez entendu l’arrivée à l’étape 7. Voici le voyage complet.",
     r: ["1er mouvement : le thème au cor. Retenez-le, il reviendra partout.", "Largo : le solo de cor anglais, l’une des plus belles mélodies de l’orchestre.", "Finale : tous les thèmes se retrouvent. Cette fois, vous les connaissez."],
     p: ["La symphonie n° 8, sur le même album", "Dvorak Symphony 8 Kertesz"] },
@@ -396,7 +396,7 @@ const ETAPES = [
   ] }
 ];
 
-// Frise : [nom affiché, naissance, mort ou null]. Le nom doit être celui du champ « c » des écoutes.
+// Frise : [nom affiché, naissance, mort ou null]. Le nom doit être celui du champ « c » des écoutes.
 const COMPOSITEURS = [
   ["Purcell", 1659, 1695], ["Vivaldi", 1678, 1741], ["Rameau", 1683, 1764], ["Bach", 1685, 1750], ["Haendel", 1685, 1759],
   ["Haydn", 1732, 1809], ["Mozart", 1756, 1791], ["Beethoven", 1770, 1827], ["Schubert", 1797, 1828], ["Berlioz", 1803, 1869],
@@ -414,7 +414,7 @@ const LEXIQUE = [
   ["Arpège", "Les notes d’un accord jouées l’une après l’autre, comme sur une harpe."],
   ["Basse continue", "La ligne grave ininterrompue qui soutient la musique baroque."],
   ["Cadence", "La fin d’une phrase musicale. Dans un concerto, c’est aussi le moment où le soliste joue seul."],
-  ["Coda", "« Queue » en italien : la section qui conclut un morceau."],
+  ["Coda", "« Queue » en italien : la section qui conclut un morceau."],
   ["Concerto", "Une œuvre pour un ou plusieurs solistes et orchestre, souvent en trois mouvements."],
   ["Crescendo", "Une augmentation progressive du volume."],
   ["Dissonance", "Des notes qui frottent entre elles et créent une tension."],
@@ -424,7 +424,7 @@ const LEXIQUE = [
   ["Motif", "La plus petite idée reconnaissable, parfois quelques notes, comme dans la 5e de Beethoven."],
   ["Mouvement", "Une partie d’une œuvre longue, séparée des autres par un court silence."],
   ["Nuance", "Le niveau sonore : piano veut dire doux, forte veut dire fort."],
-  ["Opus (op.)", "« Œuvre » : le numéro donné à une publication. Bach a son catalogue BWV, Mozart le sien, K. (Köchel)."],
+  ["Opus (op.)", "« Œuvre » : le numéro donné à une publication. Bach a son catalogue BWV, Mozart le sien, K. (Köchel)."],
   ["Orchestration", "L’art de choisir quel instrument joue quoi."],
   ["Quatuor à cordes", "Deux violons, un alto et un violoncelle, et les œuvres écrites pour eux."],
   ["Rubato", "Une souplesse dans le tempo : on ralentit ici, on rattrape là."],
